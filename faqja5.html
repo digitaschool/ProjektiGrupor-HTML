@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <link rel="stylesheet" href="css/style5.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700;900&display=swap" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>ONews - Latest Updates</title>
+</head>
+<body>
+    
+ <nav class="navbar navbar-expand-lg">
+    <div class="container-fluid nav-container">
+      <a href="index.html" class="logo" style="text-decoration: none;">
+    <img src="img/Screenshot_2026-03-30_182554-removebg-preview (1) (1).png" alt="News Logo">
+    <span>O<span>News</span></span>
+</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navLinks" aria-controls="navLinks" aria-expanded="false" aria-label="Toggle navigation">
+            <span class="navbar-toggler-icon"></span>
+        </button>
+ 
+        <div class="collapse navbar-collapse" id="navLinks">
+              <ul class="navbar-nav mx-auto mb-2 mb-lg-0 nav-links">
+                <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                <li class="nav-item"><a class="nav-link" href="topNews.html">Top News</a></li>
+                <li class="nav-item"><a class="nav-link" href="sprt.html">Sport</a></li>
+                <li class="nav-item"><a class="nav-link" href="health.html">Health</a></li>
+                <li class="nav-item"><a class="nav-link" href="faqja5.html">Action</a></li>
+            </ul>
+
+            <div class="search-box">
+                <input type="text" placeholder="Search news...">
+                <button><img src="img/loupe (1).png" width="20px" height="20px"></button>
+            </div>
+        </div>
+    </div>
+</nav>
+
+</div>
+    <section class="movies-section">
+
+    <div class="movies-header">
+        <h2>🎬 Movies</h2>
+
+        <div class="filters">
+            <span>Sort by:</span>
+
+            <select id="sortSelect">
+                <option value="latest">Latest</option>
+                <option value="year">Year</option>
+                <option value="az">A-Z</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="movies-grid" id="moviesGrid">
+
+        <div class="movie-card" data-title="Fantastic 4" data-year="2022">
+            <img src="img/ab741c795e9dc6b77d3bb7f314e44fa4.jpg">
+            <h4>Fantastic 4</h4>
+            <p>2022</p>
+        </div>
+
+        <div class="movie-card" data-title="Heart Sea" data-year="2022">
+            <img src="img/d05789d3084cdb37eca8ca36a15853ab.jpg">
+            <h4>Heart Sea</h4>
+            <p>2022</p>
+        </div>
+
+        <div class="movie-card" data-title="Kon Tiki" data-year="2020">
+            <img src="img/9eda0acec0a8b79fa4ac8a5a3ab5d0c1.jpg">
+            <h4>Kon Tiki</h4>
+            <p>2020</p>
+        </div>
+
+        <div class="movie-card" data-title="Martian" data-year="2014">
+            <img src="img/26936007d91198fdad6c252c2a6a7465.jpg">
+            <h4>Martian</h4>
+            <p>2014</p>
+        </div>
+
+        <div class="movie-card" data-title="Battleship" data-year="2017">
+            <img src="img/08c3da88e8486c44ce6ac048b118fddd.jpg">
+            <h4>Battleship</h4>
+            <p>2017</p>
+        </div>
+
+        <div class="movie-card" data-title="Avatar" data-year="2015">
+            <img src="img/5062195424b97d4776eda72457ee59bd.jpg">
+            <h4>Avatar</h4>
+            <p>2015</p>
+        </div>
+
+    </div>
+</section>
+
+
+<section class="interstellar">
+
+    <div class="overlay">
+        <div class="content">
+            <span class="year">2019</span>
+            <h1>Interstellar reunion</h1>
+            <p>
+                Our time on earth has come to an end research team takes on the most
+                important mission in the history of mankind; traveling beyond our galaxy
+                to see if humanity has a future among the stars.
+            </p>
+
+            <button class="trailer-btn" id="openTrailer">
+                 Watch trailer
+            </button>
+        </div>
+
+        <!-- <div class="videoContainer" id="videoContainer">
+    <video id="localTrailer" controls>
+        <source src="img/t1.mp4" type="video/mp4">
+    </video>
+</div>
+       -->
+    </div>
+</section>
+
+<section class="video-section">
+
+    <h2 class="title">" VIDEO GALLERY "</h2>
+
+    <div class="video-container">
+
+    
+        <div class="main-video">
+           <video width="1000px" height="700px" controls autoplay> 
+            <source src="How to train your Dragon Live Action ENDING Scene (2025).mp4" type="video/mp4">
+           </video>
+
+
+            <div class="video-text">
+                <h3>How to train your Dragon Live Action ENDING Scene</h3>
+                <p>
+                    Wing parmesan wing mozzarella crust cheese. Beef lot lasagna
+                    personal deep fresh pineapple lot.
+                </p>
+            </div>
+        </div>
+
+        <div class="side-videos">
+
+            <div class="video-card">
+                <video width="400px" height="200px" controls autoplay> 
+            <source src="img/t1.mp4" type="video/mp4">
+           </video>
+                <p>Interstellar follows a team of explorers who travel through a wormhole in space in an attempt to save humanity.</p>
+            </div>
+
+            <div class="video-card">
+            <video width="400px" height="200px" controls autoplay> 
+            <source src="The Beauty Of Avatar.mp4" type="video/mp4">
+           </video>
+                <p>Avatar 4 continues the epic journey on Pandora, exploring new regions, cultures, and conflicts as Jake Sully and Neytiri face rising threats to their world. T</p>
+            </div> </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+ <footer class="footer-section">
+        <div class="container-fluid px-5">
+            <div class="row align-items-center py-4">
+                <div class="col-md-6 d-flex align-items-center gap-4">
+                    <h3><span>O<span>News</span></span></h3>
+                    <div class="social-icons">
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                        <a href="#"><i class="bi bi-twitter-x"></i></a>
+                        <a href="#"><i class="bi bi-facebook"></i></a>
+                        <a href="#"><i class="bi bi-threads"></i></a>
+                        <a href="#"><i class="bi bi-instagram"></i></a>
+                    </div>
+                </div>
+                <div class="col-md-6 text-end">
+                    <div class="subscribe-box">
+                        <label>Subscribe to  <span>O<span>News</span></span> </label>
+                        <div class="input-group mt-2">
+                            <input type="email" placeholder="Enter your email here..." class="form-control">
+                            <button class="btn-send"><i class="bi bi-send"></i></button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <hr class="footer-divider">
+
+            <div class="row py-5">
+                <div class="col-md-2">
+                    <h6>Space and Universe</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">NASA Missions</a></li>
+                        <li><a href="#">Extraterrestrials</a></li>
+                        <li><a href="#">New Planet Discovery</a></li>
+                        <li><a href="#">Neighborhood Planets</a></li>
+                        <li><a href="#">Satellite News</a></li>
+                        <li><a href="#">Astronaut Insights</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6>Our Planet</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Earth</a></li>
+                        <li><a href="#">Discover Animals</a></li>
+                        <li><a href="#">Plants and the Life</a></li>
+                        <li><a href="#">Human & Civilization</a></li>
+                        <li><a href="#">History & Future</a></li>
+                        <li><a href="#">Predict the Future</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6>Health and Science</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Newest Science</a></li>
+                        <li><a href="#">Science Projects</a></li>
+                        <li><a href="#">Science for Humanity</a></li>
+                        <li><a href="#">The Reality of Science</a></li>
+                        <li><a href="#">Human Health</a></li>
+                        <li><a href="#">Animals & Plants Health</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6>Technology</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">Newest Technology</a></li>
+                        <li><a href="#">Technology for Humanity</a></li>
+                        <li><a href="#">Technology for Animals</a></li>
+                        <li><a href="#">Technology for Plants</a></li>
+                        <li><a href="#">Technology for the Planet</a></li>
+                        <li><a href="#">Technology for the Future</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6>Our Community</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">About Us</a></li>
+                        <li><a href="#">Advertise</a></li>
+                        <li><a href="#">Events</a></li>
+                        <li><a href="#">People Insights</a></li>
+                        <li><a href="#">Satellite News</a></li>
+                        <li><a href="#">Astronaut Insights</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-2">
+                    <h6>Our Podcasts</h6>
+                    <ul class="footer-links">
+                        <li><a href="#">It's All About Earth!</a></li>
+                        <li><a href="#">Become an Astronauts</a></li>
+                        <li><a href="#">Discover Other Life?</a></li>
+                        <li><a href="#">Our Neighborhoods</a></li>
+                        <li><a href="#">Earth From Space</a></li>
+                        <li><a href="#">The Future of Human</a></li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/main5.js"></script>
+
+</body>
+</html>
